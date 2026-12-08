@@ -1,0 +1,495 @@
+/* =========================================
+   FUENTES LOCALES
+   ========================================= */
+@font-face {
+  font-family: "Archivo Black";
+  src:
+    url("../fonts/archivo-black-regular.woff2") format("woff2"),
+    url("../fonts/archivo-black-regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/open-sans-regular.woff2") format("woff2"),
+    url("../fonts/open-sans-regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/open-sans-semi-bold.woff2") format("woff2"),
+    url("../fonts/open-sans-semi-bold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/open-sans-bold.woff2") format("woff2"),
+    url("../fonts/open-sans-bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* =========================================
+   VARIABLES Y ESTILOS BASE (1440px)
+   ========================================= */
+:root {
+  --color-bg: #0f1018;
+  --color-surface: #181a26;
+  --color-text: #ffffff;
+  --color-text-muted: #c7c9d9;
+  --color-accent: #6d6dff;
+  --font-title: "Archivo Black", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.page {
+  margin: 0;
+  position: relative;
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(
+      circle at 15% 12%,
+      rgba(109, 109, 255, 0.16),
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 88% 58%,
+      rgba(109, 109, 255, 0.12),
+      transparent 45%
+    );
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.page__container {
+  position: relative;
+  z-index: 1;
+  width: 82%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   PERFIL / ENCABEZADO
+   ========================================= */
+.profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.profile__info {
+  width: 62%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile__title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.profile__subtitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.profile__divider {
+  margin: 0 10px;
+  color: var(--color-accent);
+}
+
+.profile__description {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.profile__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 8px;
+}
+
+.profile__link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.profile__link:hover,
+.profile__link:focus-visible {
+  color: var(--color-accent);
+}
+
+.profile__link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.profile__avatar-wrap {
+  width: 34%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.profile__avatar {
+  width: 320px;
+  max-width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+/* =========================================
+   HABILIDADES Y HERRAMIENTAS
+   ========================================= */
+.skills {
+  padding-top: 48px;
+  padding-bottom: 80px;
+}
+
+.section-title {
+  margin: 0 0 36px;
+  font-family: var(--font-title);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.skills__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+}
+
+.skills__item {
+  width: 12%;
+  min-width: 64px;
+  display: flex;
+  justify-content: center;
+}
+
+.skills__icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  display: block;
+}
+
+/* =========================================
+   PROYECTOS DESTACADOS
+   ========================================= */
+.projects {
+  padding-top: 48px;
+  padding-bottom: 80px;
+}
+
+.projects__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.project-card {
+  width: 48.5%;
+  background-color: var(--color-surface);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-4px);
+  border-color: rgba(109, 109, 255, 0.45);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+}
+
+.project-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.project-card__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 16, 24, 0.05) 0%,
+    rgba(15, 16, 24, 0.48) 100%
+  );
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.project-card:hover .project-card__media::after {
+  opacity: 0.75;
+}
+
+.project-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-card__content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-grow: 1;
+}
+
+.project-card__title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.project-card__description {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.project-card__links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 8px;
+  margin-top: auto;
+}
+
+.project-card__icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.project-card__icon-link:hover,
+.project-card__icon-link:focus-visible {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+
+.project-card__icon-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.project-card__icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.project-card__icon--light {
+  filter: invert(1);
+}
+
+/* =========================================
+   CONTACTO
+   ========================================= */
+.contact {
+  padding-top: 48px;
+  padding-bottom: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.contact__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.contact__link:hover,
+.contact__link:focus-visible {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+
+.contact__link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.contact__icon {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+/* =========================================
+   ADAPTABLE: TABLET (max-width: 1023px)
+   ========================================= */
+@media (max-width: 1023px) {
+  .page__container {
+    width: 90%;
+  }
+
+  .profile {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    gap: 32px;
+  }
+
+  .profile__title {
+    font-size: 42px;
+  }
+
+  .profile__avatar {
+    width: 240px;
+    height: 240px;
+  }
+
+  .skills__item {
+    width: 28%;
+  }
+
+  .projects__list {
+    gap: 24px;
+  }
+}
+
+/* =========================================
+   ADAPTABLE: MÓVIL (max-width: 767px)
+   ========================================= */
+@media (max-width: 767px) {
+  .page__container {
+    width: 92%;
+  }
+
+  .profile {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    gap: 24px;
+  }
+
+  .profile__info,
+  .profile__avatar-wrap {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .profile__title {
+    font-size: 32px;
+  }
+
+  .profile__avatar {
+    width: 180px;
+    height: 180px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .skills__item {
+    width: 28%;
+    min-width: 56px;
+  }
+
+  .projects__list {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  .contact__list {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+}

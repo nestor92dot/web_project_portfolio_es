@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio | Néstor Julián Moscoso Rodríguez</title>
+    <link rel="stylesheet" href="./styles/normalize.css" />
+    <link rel="stylesheet" href="./styles/index.css" />
+  </head>
+  <body class="page">
+    <div class="page__container">
+      <header class="profile">
+        <div class="profile__info">
+          <h1 class="profile__title">Néstor Julián Moscoso Rodríguez.</h1>
+          <p class="profile__subtitle">
+            Desarrollador Web<span class="profile__divider" aria-hidden="true"
+              >|</span
+            >Frontend
+          </p>
+          <p class="profile__description">
+            Hola, soy desarrollador web en formación. Construyo sitios web
+            limpios, responsivos y enfocados en una buena experiencia de
+            usuario, aplicando buenas prácticas de HTML, CSS y control de
+            versiones con Git y GitHub.
+          </p>
+          <div class="profile__actions">
+            <a class="profile__link" href="#proyectos">Ver proyectos</a>
+            <a
+              class="profile__link"
+              href="https://github.com/nestor92dot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Enlace a GitHub
+            </a>
+            <a
+              class="profile__link"
+              href="./cv.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Descargar CV
+            </a>
+          </div>
+        </div>
+
+        <div class="profile__avatar-wrap">
+          <img
+            class="profile__avatar"
+            src="./images/foto.jpg"
+            alt="Foto de perfil de Néstor Julián Moscoso Rodríguez"
+          />
+        </div>
+      </header>
+
+      <main>
+        <section class="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title" class="section-title">
+            Habilidades y herramientas
+          </h2>
+          <ul class="skills__list">
+            <li class="skills__item">
+              <img class="skills__icon" src="./images/html.svg" alt="HTML5" />
+            </li>
+            <li class="skills__item">
+              <img class="skills__icon" src="./images/css.svg" alt="CSS3" />
+            </li>
+            <li class="skills__item">
+              <img
+                class="skills__icon"
+                src="./images/js.svg"
+                alt="JavaScript"
+              />
+            </li>
+            <li class="skills__item">
+              <img class="skills__icon" src="./images/git.svg" alt="Git" />
+            </li>
+            <li class="skills__item">
+              <img
+                class="skills__icon"
+                src="./images/github.svg"
+                alt="GitHub"
+              />
+            </li>
+            <li class="skills__item">
+              <img
+                class="skills__icon"
+                src="./images/chatgpt.svg"
+                alt="Inteligencia Artificial"
+              />
+            </li>
+          </ul>
+        </section>
+
+        <section
+          id="proyectos"
+          class="projects"
+          aria-labelledby="projects-title"
+        >
+          <h2 id="projects-title" class="section-title">
+            Proyectos destacados
+          </h2>
+          <div class="projects__list">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  class="project-card__image"
+                  src="./images/proyecto_cafeteria.png"
+                  alt="Vista previa del proyecto web de la cafetería"
+                />
+              </div>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Página web de una cafetería</h3>
+                <p class="project-card__description">
+                  Sitio web desarrollado con HTML5 semántico y CSS3,
+                  estructurado con Flexbox y diseño organizado para presentar la
+                  propuesta y secciones principales de la cafetería.
+                </p>
+                <div class="project-card__links">
+                  <a
+                    class="project-card__icon-link"
+                    href="https://nestor92dot.github.io/web_project_coffeeshop_es/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver proyecto en vivo"
+                  >
+                    <img
+                      class="project-card__icon project-card__icon--light"
+                      src="./images/link-external.svg"
+                      alt="Abrir sitio en vivo"
+                    />
+                  </a>
+                  <a
+                    class="project-card__icon-link"
+                    href="https://github.com/nestor92dot/web_project_coffeeshop_es"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver repositorio en GitHub"
+                  >
+                    <img
+                      class="project-card__icon"
+                      src="./images/github.svg"
+                      alt="Repositorio en GitHub"
+                    />
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  class="project-card__image"
+                  src="./images/project-placeholder.svg"
+                  alt="Vista previa del próximo proyecto"
+                />
+              </div>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Mi próximo proyecto</h3>
+                <p class="project-card__description">
+                  Espacio reservado para seguir sumando aplicaciones y sitios
+                  web desarrollados a medida que avanzo en mi formación como
+                  desarrollador.
+                </p>
+                <div class="project-card__links">
+                  <a
+                    class="project-card__icon-link"
+                    href="https://github.com/nestor92dot/web_project_portfolio_es"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver repositorio del portafolio en GitHub"
+                  >
+                    <img
+                      class="project-card__icon"
+                      src="./images/github.svg"
+                      alt="Repositorio en GitHub"
+                    />
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" class="section-title">Contacto</h2>
+        <ul class="contact__list">
+          <li>
+            <a
+              class="contact__link"
+              href="https://github.com/nestor92dot"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <img
+                class="contact__icon"
+                src="./images/github.svg"
+                alt="GitHub"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              class="contact__link"
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <img
+                class="contact__icon"
+                src="./images/linkedIn.svg"
+                alt="LinkedIn"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              class="contact__link"
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <img
+                class="contact__icon"
+                src="./images/instagram.svg"
+                alt="Instagram"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              class="contact__link"
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <img
+                class="contact__icon"
+                src="./images/facebook.svg"
+                alt="Facebook"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              class="contact__link"
+              href="https://x.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
+            >
+              <img class="contact__icon" src="./images/xtwitter.svg" alt="X" />
+            </a>
+          </li>
+        </ul>
+      </footer>
+    </div>
+  </body>
+</html>
